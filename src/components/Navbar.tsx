@@ -3,7 +3,7 @@
 import { Link, Sun, Moon, User, Settings, LogOut } from 'lucide-react'
 import { Button } from './ui/button'
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator } from './ui/dropdown-menu'
-// import { SidebarTrigger } from './ui/sidebar'
+import { SidebarTrigger } from './ui/sidebar'
 import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar'
 import { useTheme } from 'next-themes'
 
@@ -13,9 +13,9 @@ export default function Navbar() {
   return (
     <nav className="p-4 flex items-center justify-between sticky top-0 bg-background z-10">
       {/* LEFT */}
-      {/* <SidebarTrigger /> */}
+      <SidebarTrigger />
       
-      <Button variant="outline">Custom Button</Button> 
+      {/* <Button variant="outline">Custom Button</Button>  */}
      
       {/* RIGHT */}
       <div className="flex items-center gap-4">
