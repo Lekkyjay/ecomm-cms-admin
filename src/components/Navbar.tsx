@@ -1,6 +1,7 @@
 'use client'
 
-import { Link, Sun, Moon, User, Settings, LogOut } from 'lucide-react'
+import Link from 'next/link'
+import { Sun, Moon, User, Settings, LogOut } from 'lucide-react'
 import { Button } from './ui/button'
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator } from './ui/dropdown-menu'
 import { SidebarTrigger } from './ui/sidebar'
